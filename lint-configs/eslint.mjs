@@ -47,7 +47,6 @@ import renderGlimmerNoInlineComponent from "./eslint-rules/render-glimmer-no-inl
 import serviceInjectImport from "./eslint-rules/service-inject-import.mjs";
 import sortClassMembers from "./eslint-rules/sort-class-members.mjs";
 import templateAttributeGrouping from "./eslint-rules/template-attribute-grouping.mjs";
-import templateNoRedundantFn from "./eslint-rules/template-no-redundant-fn.mjs";
 import templateTagNoSelfThis from "./eslint-rules/template-tag-no-self-this.mjs";
 import testFilenameSuffix from "./eslint-rules/test-filename-suffix.mjs";
 import themeImports from "./eslint-rules/theme-imports.mjs";
@@ -168,7 +167,6 @@ export default [
           "service-inject-import": serviceInjectImport,
           "truth-helpers-imports": truthHelpersImports,
           "ember-keywords": emberKeywords,
-          "template-no-redundant-fn": templateNoRedundantFn,
           "no-unused-services": noUnusedServices,
           "plugin-api-no-version": pluginApiNoVersion,
           "theme-imports": themeImports,
@@ -410,8 +408,6 @@ export default [
       "discourse/service-inject-import": ["error"],
       "discourse/truth-helpers-imports": ["error"],
       "discourse/ember-keywords": ["error"],
-      "ember/template-no-redundant-fn": "off",
-      "discourse/template-no-redundant-fn": ["error"],
       "discourse/no-unused-services": ["error"],
       "discourse/plugin-api-no-version": ["error"],
       "discourse/theme-imports": ["error"],
