@@ -16,6 +16,7 @@ import deprecatedImports from "./eslint-rules/deprecated-imports.mjs";
 import deprecatedLookups from "./eslint-rules/deprecated-lookups.mjs";
 import deprecatedPluginApis from "./eslint-rules/deprecated-plugin-apis.mjs";
 import discourseCommonImports from "./eslint-rules/discourse-common-imports.mjs";
+import emberKeywords from "./eslint-rules/ember-keywords.mjs";
 import i18nImport from "./eslint-rules/i18n-import-location.mjs";
 import i18nT from "./eslint-rules/i18n-t.mjs";
 import keepArraySorted from "./eslint-rules/keep-array-sorted.mjs";
@@ -46,11 +47,11 @@ import renderGlimmerNoInlineComponent from "./eslint-rules/render-glimmer-no-inl
 import serviceInjectImport from "./eslint-rules/service-inject-import.mjs";
 import sortClassMembers from "./eslint-rules/sort-class-members.mjs";
 import templateAttributeGrouping from "./eslint-rules/template-attribute-grouping.mjs";
+import templateNoRedundantFn from "./eslint-rules/template-no-redundant-fn.mjs";
 import templateTagNoSelfThis from "./eslint-rules/template-tag-no-self-this.mjs";
 import testFilenameSuffix from "./eslint-rules/test-filename-suffix.mjs";
 import themeImports from "./eslint-rules/theme-imports.mjs";
 import truthHelpersImports from "./eslint-rules/truth-helpers-imports.mjs";
-import truthHelpersKeywords from "./eslint-rules/truth-helpers-keywords.mjs";
 import uiKitImports from "./eslint-rules/ui-kit-imports.mjs";
 
 let decoratorsPluginPath = import.meta
@@ -166,7 +167,8 @@ export default [
           "keep-array-sorted": keepArraySorted,
           "service-inject-import": serviceInjectImport,
           "truth-helpers-imports": truthHelpersImports,
-          "truth-helpers-keywords": truthHelpersKeywords,
+          "ember-keywords": emberKeywords,
+          "template-no-redundant-fn": templateNoRedundantFn,
           "no-unused-services": noUnusedServices,
           "plugin-api-no-version": pluginApiNoVersion,
           "theme-imports": themeImports,
@@ -407,7 +409,9 @@ export default [
       "discourse/i18n-t": ["error"],
       "discourse/service-inject-import": ["error"],
       "discourse/truth-helpers-imports": ["error"],
-      "discourse/truth-helpers-keywords": ["error"],
+      "discourse/ember-keywords": ["error"],
+      "ember/template-no-redundant-fn": "off",
+      "discourse/template-no-redundant-fn": ["error"],
       "discourse/no-unused-services": ["error"],
       "discourse/plugin-api-no-version": ["error"],
       "discourse/theme-imports": ["error"],
